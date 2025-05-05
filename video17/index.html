@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+    <style>
+        /* element selectors */
+        /* div{
+            color: brown;
+            background-color: red;
+        } */
+         /* class selectors */
+         .first{
+            color: #9d1212;
+         }
+         #one{
+            background-color: rgb(68, 0, 255);
+         }
+        #green{
+            color: red;
+        }
+        /* child selectors */
+        div > p{
+            color: red;
+        }
+        /* descendent selectors */
+        div p{
+            color: rgb(165, 18, 28);
+        }
+        /* universal selectors */
+        * {
+            margin: auto;
+            padding: 0%;
+        }
+        /* Pseudo selectors */
+        a:visited{
+            color: #9d1212;
+        }
+        a:link{
+            color:#0ba159
+        }
+        a:active{
+            background-color: red;
+        }
+        a:hover{
+            background-color: brown;
+        }
+        p:first-child{
+            background-color: blackDS;
+        }
+    </style>
+</head>
+<body>
+    <div >
+        i am building the first css file
+    </div>
+    <div class="first">
+        i am div.
+    </div>
+    <div id="green">
+    <p id="one">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat, distinctio. Reiciendis voluptatibus, minima accusantium architecto nemo molestias nesciunt, provident saepe, delectus doloremque porro.</p>
+    </div>
+    <div>
+        <main>
+            how the josh guys for the new semester. which should be more intersting because after this sem we are going last year.
+        </main>
+        <p>yes</p>
+        <article>
+        <p>what do u think about it.</p>
+        <a href="https://www.google.com">Go to Google</a>
+        <a href="https://www.facebook2.com">Go to facebook</a>
+    </article>
+    </div>
+</body>
+</html>
