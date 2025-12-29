@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>javascripts dom insertation and removing</title>
+</head>
+<body>
+    <div class="container red bhgrene" style="display: flex;" data-createdby="bimal" data-conceptby="kik">
+        <div class="box">hey i am bimal</div>
+        <script>
+            // let div = document.createElement('div');
+            // div.innerHTML = "i hav bben innsedted by <b> by bimal</b>" 
+            // div.setAttribute("class", "created");
+            // document.querySelector('.container').append(div)
+           let cont = document.querySelector(".container")
+           cont.insertAdjacentHTML("beforebegin","<b> hey i had gone patan mausem today </b>") 
+</script>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+.container{
+    display: flex;
+    gap: 200px;
+    background-color: aqua;
+    justify-content: center; 
+     align-items: center; 
+    
+}
+.sec_cont{
+    display: flex;
+    gap: 20px;
+    background-color: aqua;
+    justify-content: center;
+    align-items: center;
+    
+}
+.item5{
+    display: flex;
+    width: 30px;
+    height: auto;
+    
+   
+}
+img{
+    width: 30px;
+    height: 30px;
+
+}
+.item1::after{
+    content: "UltraEdit";
+   
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css animation</title>
+    <style>
+    .container{
+        background-color:rgb(116, 116, 177);
+        height: 30vh;
+        width: 40vw;
+
+    }
+    .box{
+        background-color: rgb(255, 0, 0);
+        height: 30px;
+        width: 40px;
+        /* animation-name: bimalKoAnimation;
+        animation-duration: 4s;
+        animation-delay: 1s;
+        animation-iteration-count: infinite;
+        animation-timing-function: cubic-bezier(0.215, 0.610, 0.355, 1);
+        /* animation-direction: alternate-reverse; */
+        /* animation-play-state: paused; */ 
+        /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+        animation: bimalKoAnimation 1s ease-in-out 2 forwards, 
+                   bimal1 1s ease-in 2 forwards;
+    }
+    @keyframes bimalKoAnimation {
+        from{
+
+        }
+        to{
+            background-color: blue;
+            transform: translateX(1000px);
+        }
+        
+    }
+    @keyframes bimal1 {
+        0%{
+            transform: rotate(230deg);
+        }
+        30%{
+            transform: rotate(230deg) scale(1.5);
+        }
+        70%{
+            transform: rotate(250deg) scale(1.5) translateX(100px);
+        }
+        100%{
+            transform: rotate(270deg);
+        }
+        
+    }
+    </style>
+</head>
+<body>
+   <div class="container">
+    <div class="box">
+        Box
+    </div>
+   </div> 
+</body>
+</html>

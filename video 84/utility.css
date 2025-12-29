@@ -1,0 +1,100 @@
+.border{
+    border: 2px solid red;
+    margin: 3px;
+
+}
+.flex{
+    display: flex;
+
+}
+.justify-center{
+    justify-content: center;
+}
+.items-center{
+    align-items: center;
+}
+.bg-black{
+    background-color: black;
+    color: white;
+}
+.invert{
+    filter: invert(1);
+}
+.bg-grey{
+    background-color: rgb(150, 149, 149);
+}
+.rounded{
+    border-radius: 7px;
+}
+.m-1{
+    margin: 5px;
+}
+.p-1{
+    padding: 10px;
+}
+
+/* --- Customize colors here --- */
+:root{
+  --scrollbar-track: #111217;   /* page background behind the thumb */
+  --scrollbar-thumb: #2f3542;   /* thumb color */
+  --scrollbar-thumb-hover: #424a5e; /* thumb on hover */
+  --scrollbar-outline: rgba(255,255,255,0.03); /* subtle outline/glow */
+  --scrollbar-radius: 8px;
+  --scrollbar-size: 12px; /* thickness */
+}
+
+/* Apply to entire page */
+html, body {
+  height: 100%;
+  background: #0b0d10;
+  color: #e6eef7;
+}
+
+/* --- WebKit browsers (Chrome, Edge, Safari, Opera) --- */
+::-webkit-scrollbar {
+  width: var(--scrollbar-size);
+  height: var(--scrollbar-size);
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+  border-radius: var(--scrollbar-radius);
+  box-shadow: inset 0 0 0 1px var(--scrollbar-outline);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--scrollbar-thumb), var(--scrollbar-thumb));
+  border-radius: var(--scrollbar-radius);
+  border: 3px solid transparent; /* creates space around thumb */
+  background-clip: padding-box;  /* keep border visible as gap */
+  min-height: 30px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--scrollbar-thumb-hover), var(--scrollbar-thumb-hover));
+}
+
+/* optional: small corner where horizontal/vertical meet */
+::-webkit-scrollbar-corner {
+  background: var(--scrollbar-track);
+}
+
+/* --- Firefox --- */
+/* thin or auto; use scrollbar-color for styling */
+* {
+  scrollbar-width: thin; /* auto | thin | none */
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+/* --- Example: style a specific scrollable container (optional) --- */
+.scrollable {
+  max-height: 300px;
+  overflow: auto;
+  padding-right: 8px; /* avoid content hiding behind track */
+}
+
+/* Accessibility: more contrast when focused (keyboard users) */
+:focus-visible::-webkit-scrollbar-thumb {
+  outline: 2px solid #ffffff10;
+  outline-offset: -2px;
+}

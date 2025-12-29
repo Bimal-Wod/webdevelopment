@@ -1,0 +1,8 @@
+.foot{
+    font-size: large;
+    font-weight: bold;
+    justify-content: center;
+    
+    position: fixed;
+    bottom: 0;
+}
