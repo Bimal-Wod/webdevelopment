@@ -29,21 +29,21 @@ const Username = async ({ params }) => {
             <ul className="mx-5">
               <li className="my-4 flex gap-3 items-center" >
                 <img width={30} src="avatar.gif" alt="user avatar" />
-                <span>Bikash donate <span className="font-bold">&59</span>  with message "I suppoet you bro. Lots of love"</span>
+                <span>Hitesh donate <span className="font-bold">&89</span>  with message "I suppoet you bro. Lots of love"</span>
               </li>
               <li className="my-4 flex gap-3 items-center" >
                 <img width={30} src="avatar.gif" alt="user avatar" />
-                <span>Bikash donate <span className="font-bold">&59</span>  with message "I suppoet you bro. Lots of love"</span>
+                <span>Kamal donate <span className="font-bold">&59</span>  with message "I suppoet you bro. Lots of love"</span>
               </li>
               <li className="my-4 flex gap-3 items-center" >
                 <img width={30} src="avatar.gif" alt="user avatar" />
-                <span>Bikash donate <span className="font-bold">&59</span>  with message "I suppoet you bro. Lots of love"</span>
+                <span>Bimal donate <span className="font-bold">&59</span>  with message "I suppoet you bro. Lots of love"</span>
               </li>
 
             </ul>
           </div>
           <div className="makePayment w-1/2 bg-slate-900 rounded-lg text-white p-10">
-            <h className="text-2xl font-bold my-5">Make a Payment</h>
+            <h2 className="text-2xl font-bold my-5">Make a Payment</h2>
             <div className="flex m-4 flex-col">
               <div>
 
@@ -51,7 +51,7 @@ const Username = async ({ params }) => {
               </div>
               <input type="text" className="w-full p-3 m-2 rounded-lg bg-slate-800 " placeholder="Enter Message " name="" id="" />
               <input type="text" className="w-full p-3 m-2 rounded-lg bg-slate-800 " placeholder="Enter Amount " name="" id="" />
-              <button type="button" class="text-white bg-gradient-to-br from-purple-600 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-blue-300 dark:focus:ring-blue-800 font-medium rounded-base text-sm px-4 py-2.5 m-2 rounded-full text-center leading-5">Pay</button>
+              <button type="button" className="text-white bg-gradient-to-br from-purple-600 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-blue-300 dark:focus:ring-blue-800 font-medium rounded-base text-sm px-4 py-2.5 m-2 rounded-full text-center leading-5">Pay</button>
 
             </div>
             <div className="flex gap-2 mt-5">

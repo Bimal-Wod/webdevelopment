@@ -12,7 +12,8 @@ const Dashboard = () => {
         username: "",
         profile: "",
         cover: "",
-        khalti: ""
+        khalti: "",
+        khalti_secret: ""
     });
 
     // Handle Redirect if not logged in
@@ -48,37 +49,41 @@ const Dashboard = () => {
                 {/* Name */}
                 <div className="my-2">
                     <label htmlFor="name" className="block mb-2 text-sm font-medium text-white dark:text-white">Name</label>
-                    <input value={form.name} onChange={handleChange} type="text" name='name' id="name" className="block w-full p-2 text-white border border-gray-300 rounded-lg bg-gray-50 text-xs focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:text-white" />
+                    <input value={form.name} onChange={handleChange} type="text" name='name' id="name" className="block w-full p-2 text-black bblack border-gray-300 rounded-lg bg-gray-50 text-xs focus:ring-blue-500 black:border-blue-500 dark:bg-gray-700black:border-gray-600 dark:text-white" />
                 </div>
 
                 {/* Email - Note the name='email' */}
                 <div className="my-2">
                     <label htmlFor="email" className="block mb-2 text-sm font-medium text-white dark:text-white">Email</label>
-                    <input value={form.email} onChange={handleChange} type="email" name='email' id="email" className="block w-full p-2 text-white border border-gray-300 rounded-lg bg-gray-50 text-xs focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:text-white" />
+                    <input value={form.email} onChange={handleChange} type="email" name='email' id="email" className="block w-full p-2 text-black bblack border-gray-300 rounded-lg bg-gray-50 text-xs focus:ring-blue-500 black:border-blue-500 dark:bg-gray-700black:border-gray-600 dark:text-white" />
                 </div>
 
                 {/* Username - Note the name='username' */}
                 <div className="my-2">
                     <label htmlFor="username" className="block mb-2 text-sm font-medium text-white dark:text-white">Username</label>
-                    <input value={form.username} onChange={handleChange} type="text" name='username' id="username" className="block w-full p-2 text-white border border-gray-300 rounded-lg bg-gray-50 text-xs focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:text-white" />
+                    <input value={form.username} onChange={handleChange} type="text" name='username' id="username" className="block w-full p-2 text-black bblack border-gray-300 rounded-lg bg-gray-50 text-xs focus:ring-blue-500 black:border-blue-500 dark:bg-gray-700black:border-gray-600 dark:text-white" />
                 </div>
 
                 {/* Profile Picture */}
                 <div className="my-2">
                     <label htmlFor="profile" className="block mb-2 text-sm font-medium text-white dark:text-white">Profile Picture URL</label>
-                    <input value={form.profile} onChange={handleChange} type="text" name='profile' id="profile" className="block w-full p-2 text-white border border-gray-300 rounded-lg bg-gray-50 text-xs focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:text-white" />
+                    <input value={form.profile} onChange={handleChange} type="text" name='profile' id="profile" className="block w-full p-2 text-black bblack border-gray-300 rounded-lg bg-gray-50 text-xs focus:ring-blue-500 black:border-blue-500 dark:bg-gray-700black:border-gray-600 dark:text-white" />
                 </div>
 
                 {/* Cover Picture */}
                 <div className="my-2">
                     <label htmlFor="cover" className="block mb-2 text-sm font-medium text-white dark:text-white">Cover Picture URL</label>
-                    <input value={form.cover} onChange={handleChange} type="text" name='cover' id="cover" className="block w-full p-2 text-white border border-gray-300 rounded-lg bg-gray-50 text-xs focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:text-white" />
+                    <input value={form.cover} onChange={handleChange} type="text" name='cover' id="cover" className="block w-full p-2 text-black bblack border-gray-300 rounded-lg bg-gray-50 text-xs focus:ring-blue-500 black:border-blue-500 dark:bg-gray-700black:border-gray-600 dark:text-white" />
                 </div>
 
                 {/* Khalti */}
                 <div className="my-2">
                     <label htmlFor="khalti" className="block mb-2 text-sm font-medium text-white dark:text-white">Khalti ID</label>
-                    <input value={form.khalti} onChange={handleChange} type="text" name='khalti' id="khalti" className="block w-full p-2 text-white border border-gray-300 rounded-lg bg-gray-50 text-xs focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:text-white" />
+                    <input value={form.khalti} onChange={handleChange} type="text" name='khalti' id="khalti" className="block w-full p-2 text-black bblack border-gray-300 rounded-lg bg-gray-50 text-xs focus:ring-blue-500 black:border-blue-500 dark:bg-gray-700black:border-gray-600 dark:text-white" />
+                </div>
+                <div className="my-2">
+                    <label htmlFor="khalti Secret" className="block mb-2 text-sm font-medium text-white dark:text-white">Khalti secret</label>
+                    <input value={form.khalti_secret} onChange={handleChange} type="text" name='khalti-secret' id="khalti-secret" className="block w-full p-2 text-black bblack border-gray-300 rounded-lg bg-gray-50 text-xs focus:ring-blue-500 black:border-blue-500 dark:bg-gray-700black:border-gray-600 dark:text-white" />
                 </div>
 
                 {/* Submit Button */}
