@@ -1,7 +1,5 @@
-import mongooose from "mongoose"
-const {Schema} = mongooose
-import mongoose, { model, models } from "mongoose";
-
+import mongoose from "mongoose";
+const { Schema } = mongoose;
 
 const UserSchema = new Schema({
     email:{type:String, required: true},
@@ -9,6 +7,8 @@ const UserSchema = new Schema({
     username:{type:String, required: true},
     profilepic:{type:String},
     coverpic:{type:String},
+    khalti_id: { type: String },
+    khaltisecret: { type: String },
     createdAt:{type:Date, default:Date.now},
     updatedAt:{type:Date, default:Date.now},
 })
