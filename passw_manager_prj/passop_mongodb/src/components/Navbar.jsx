@@ -6,13 +6,14 @@ const Navbar = () => {
             <div className="mycontainer flex justify-between items-center
     px-3 h-8 py-2">
 
-
+                
 
                 <div className="logo font-bold text-white text-2xl">
                     <span className='text-green-700'>&lt;</span>
                     Pass
                     <span className='text-green-700'>OP&gt;</span>
                 </div>
+                <div className='items-center text-2xl text-blue-500'><h1>Bimal Wod</h1></div>
                 {/* <ul>
                     <li className='flex gap-4'>
                         <a className='hover:cursor-pointer' href="/">Home</a>
